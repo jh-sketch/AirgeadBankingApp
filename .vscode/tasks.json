@@ -1,0 +1,27 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build AirgeadBankingApp",
+      "type": "shell",
+      "command": "g++",
+      "args": [
+        "-std=c++17",
+        "-Wall",
+        "-Wextra",
+        "-o",
+        "AirgeadBankingApp",
+        "main.cpp",
+        "balanceWithMonthlyDeposit.cpp",
+        "balanceWithoutMonthlyDeposit.cpp",
+        "PrintDetails.cpp"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": ["$gcc"],
+      "detail": "Build the Airgead Banking App"
+    }
+  ]
+}
